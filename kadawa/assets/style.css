@@ -1,0 +1,32 @@
+/* KADAWA pages (privacy, delete account, support) in the game's look: navy, cream titles, cyan accents. */
+@font-face { font-family: Lilita; src: url("LilitaOne-Regular.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: Nunito; src: url("Nunito-SemiBold.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+@font-face { font-family: Nunito; src: url("Nunito-ExtraBold.ttf") format("truetype"); font-weight: 800; font-display: swap; }
+:root { --navy: #0B1E44; --card: #13306A; --line: rgba(156, 211, 255, .28); --cream: #F8ECD5; --cyan: #03FADE; --text: #DCE6F7; --soft: #A9C1E6; --yellow: #FDD417; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: linear-gradient(180deg, #13306A 0%, #0D2550 40%, #0A1D3E 100%) fixed; background-color: var(--navy); color: var(--text);
+  font-family: Nunito, system-ui, -apple-system, sans-serif; font-weight: 600; font-size: 17px; line-height: 1.6; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+header { text-align: center; padding: 8px 0 4px; }
+header a.logo img { width: min(300px, 70vw); height: auto; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 12px 0 24px; }
+nav a { color: var(--text); text-decoration: none; padding: 8px 16px; border-radius: 999px; border: 2px solid var(--line); font-weight: 800; font-size: 15px; }
+nav a[aria-current="page"] { background: var(--cyan); border-color: var(--cyan); color: #0B182E; }
+h1 { font-family: Lilita, Nunito, sans-serif; font-weight: normal; color: var(--cream); font-size: clamp(32px, 8vw, 46px); line-height: 1.1; margin: 8px 0 4px; letter-spacing: .5px; }
+h2 { font-family: Lilita, Nunito, sans-serif; font-weight: normal; color: var(--cream); font-size: 24px; margin: 28px 0 6px; letter-spacing: .5px; }
+.updated { color: var(--soft); font-size: 14px; margin: 0 0 16px; }
+.card { background: rgba(19, 48, 106, .7); border: 2px solid var(--line); border-radius: 22px; padding: 18px 20px; margin: 16px 0; }
+.card.key { border-color: var(--cyan); }
+ul, ol { padding-left: 22px; } li { margin: 4px 0; }
+a { color: var(--cyan); }
+strong { color: #fff; font-weight: 800; }
+.steps { counter-reset: s; list-style: none; padding: 0; }
+.steps li { counter-increment: s; position: relative; padding: 6px 0 6px 46px; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: 4px; width: 32px; height: 32px; border-radius: 50%; background: var(--yellow); color: #0B182E;
+  font-weight: 800; display: flex; align-items: center; justify-content: center; }
+.button { display: inline-block; background: var(--yellow); color: #0B182E; text-decoration: none; font-weight: 800; padding: 12px 22px; border-radius: 999px; box-shadow: 0 5px 0 #B26A06; margin: 6px 0; }
+footer { margin-top: 40px; color: var(--soft); font-size: 14px; text-align: center; }
+footer a { color: var(--soft); }
+.card > h2:first-child { margin-top: 0; }
+.card > strong:first-child { display: block; }
