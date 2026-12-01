@@ -1,0 +1,29 @@
+/* Zoomland pages (home, privacy, support) in the game's pop look: teal sky, cream cards, thick ink outlines. */
+@font-face { font-family: ZTitle; src: url("Title.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: Inter; src: url("Inter-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Inter; src: url("Inter-ExtraBold.ttf") format("truetype"); font-weight: 800; font-display: swap; }
+:root { --teal: #2FB8B0; --ink: #1B1530; --cream: #FFF6E4; --pink: #FF6F7D; --yellow: #FFC93C; --violet: #5B3FA8; --soft: #5E5873; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--teal) radial-gradient(circle at 20% 10%, #45CBC2 0 18%, transparent 19%) fixed; color: var(--ink);
+  font-family: Inter, system-ui, -apple-system, sans-serif; font-size: 17px; line-height: 1.6; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+header { text-align: center; padding: 8px 0 4px; }
+header a.logo img { width: min(420px, 86vw); height: auto; }
+header a.word { font-family: ZTitle, sans-serif; font-size: 56px; color: var(--yellow); text-decoration: none; -webkit-text-stroke: 2px var(--ink); paint-order: stroke fill; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 12px 0 24px; }
+nav a { color: var(--ink); background: var(--cream); text-decoration: none; padding: 8px 16px; border-radius: 999px; border: 3px solid var(--ink); font-weight: 800; font-size: 15px; box-shadow: 0 3px 0 var(--ink); }
+nav a[aria-current="page"] { background: var(--yellow); }
+main { background: var(--cream); border: 3px solid var(--ink); border-radius: 26px; padding: 22px 24px; box-shadow: 0 6px 0 var(--ink); }
+h1 { font-family: ZTitle, Inter, sans-serif; font-weight: normal; color: var(--violet); font-size: clamp(32px, 8vw, 46px); line-height: 1.1; margin: 4px 0 8px; }
+h2 { font-family: ZTitle, Inter, sans-serif; font-weight: normal; color: var(--violet); font-size: 24px; margin: 26px 0 6px; }
+.updated { color: var(--soft); font-size: 14px; margin: 0 0 16px; }
+.card { background: #fff; border: 3px solid var(--ink); border-radius: 20px; padding: 14px 18px; margin: 14px 0; }
+ul { padding-left: 22px; } li { margin: 4px 0; }
+a { color: #C2324A; font-weight: 800; }
+strong { font-weight: 800; }
+.card > strong:first-child { display: block; }
+.card p { margin: 4px 0 0; }
+.button { display: inline-block; background: var(--pink); color: #fff; text-decoration: none; font-weight: 800; padding: 12px 22px; border-radius: 999px; border: 3px solid var(--ink); box-shadow: 0 4px 0 var(--ink); margin: 6px 0; }
+footer { margin-top: 32px; color: var(--ink); font-size: 14px; text-align: center; }
+footer a { color: var(--ink); }
